@@ -164,15 +164,4 @@ Bütün FAQ-ları `order_number`-ə görə artan sıra ilə qaytarır.
 | 9 | message: `Short text` | 400 Message must be at least 20 characters |
 | 10 | GET /api/support/faqs | 200, order_number artan sırada |
 
-Hər testin screenshot-ını Discord-da paylaş.
 
-## Git-ə push
-
-```bash
-git init
-git add .
-git commit -m "BE-SP-001: support contact endpoint and faqs"
-git branch -M main
-git remote add origin <repo-url>
-git push -u origin main
-```
